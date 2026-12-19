@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="84" viewBox="0 0 1080 84" role="img" aria-label="smallDuck shell: kernel drivers, virtualization, game security and binary analysis">
+<title>smallDuck · research directories</title>
+<style>
+text{font-family:"Cascadia Mono",Consolas,"DejaVu Sans Mono",monospace;font-size:34px;font-weight:600}
+@keyframes print0{0%{clip-path:inset(0 100% 0 0);animation-timing-function:steps(23)}8.9623%{clip-path:inset(0)}20.8962%{clip-path:inset(0);animation-timing-function:steps(23)}25%,100%{clip-path:inset(0 100% 0 0)}}
+@keyframes caret0{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(23)}8.9623%{transform:translateX(483px);opacity:1}20.8962%{transform:translateX(483px);opacity:1;animation-timing-function:steps(23)}25%{transform:translateX(0);opacity:1}25.01%,100%{opacity:0}}
+.line0{transform-box:fill-box;clip-path:inset(0 100% 0 0);animation:print0 21200ms linear -2150ms infinite}.pos0{opacity:0;animation:caret0 21200ms linear -2150ms infinite}
+@keyframes print1{0%{clip-path:inset(0 100% 0 0);animation-timing-function:steps(23)}8.9623%{clip-path:inset(0)}20.8962%{clip-path:inset(0);animation-timing-function:steps(23)}25%,100%{clip-path:inset(0 100% 0 0)}}
+@keyframes caret1{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(23)}8.9623%{transform:translateX(483px);opacity:1}20.8962%{transform:translateX(483px);opacity:1;animation-timing-function:steps(23)}25%{transform:translateX(0);opacity:1}25.01%,100%{opacity:0}}
+.line1{transform-box:fill-box;clip-path:inset(0 100% 0 0);animation:print1 21200ms linear 3150ms infinite}.pos1{opacity:0;animation:caret1 21200ms linear 3150ms infinite}
+@keyframes print2{0%{clip-path:inset(0 100% 0 0);animation-timing-function:steps(22)}8.9623%{clip-path:inset(0)}20.8962%{clip-path:inset(0);animation-timing-function:steps(22)}25%,100%{clip-path:inset(0 100% 0 0)}}
+@keyframes caret2{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(22)}8.9623%{transform:translateX(462px);opacity:1}20.8962%{transform:translateX(462px);opacity:1;animation-timing-function:steps(22)}25%{transform:translateX(0);opacity:1}25.01%,100%{opacity:0}}
+.line2{transform-box:fill-box;clip-path:inset(0 100% 0 0);animation:print2 21200ms linear 8450ms infinite}.pos2{opacity:0;animation:caret2 21200ms linear 8450ms infinite}
+@keyframes print3{0%{clip-path:inset(0 100% 0 0);animation-timing-function:steps(24)}8.9623%{clip-path:inset(0)}20.8962%{clip-path:inset(0);animation-timing-function:steps(24)}25%,100%{clip-path:inset(0 100% 0 0)}}
+@keyframes caret3{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(24)}8.9623%{transform:translateX(504px);opacity:1}20.8962%{transform:translateX(504px);opacity:1;animation-timing-function:steps(24)}25%{transform:translateX(0);opacity:1}25.01%,100%{opacity:0}}
+.line3{transform-box:fill-box;clip-path:inset(0 100% 0 0);animation:print3 21200ms linear 13750ms infinite}.pos3{opacity:0;animation:caret3 21200ms linear 13750ms infinite}
+
+@keyframes blink{50%{opacity:.05}}
+@keyframes beat{0%,100%{transform:scaleY(.35)}45%{transform:scaleY(1)}}
+.beat{transform-origin:center;animation:beat 830ms ease-in-out infinite}
+.blink{animation:blink 950ms step-end infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.line0{clip-path:none}.pos0{opacity:1;transform:translateX(483px)}}
+</style>
+<rect width="1078" height="82" x="1" y="1" rx="14" fill="#121b36" stroke="#384571" stroke-width="2"/>
+<circle cx="35" cy="42" r="8" fill="#fa85a4"/><circle cx="63" cy="42" r="8" fill="#ffd076"/><circle cx="91" cy="42" r="8" fill="#64ecd1"/>
+<text x="123" y="54" fill="#73f7dd" textLength="184" lengthAdjust="spacingAndGlyphs">smallDuck</text>
+<text x="316" y="54" fill="#c4a4ff">$</text>
+<g transform="translate(358,0)"><g class="line0"><rect width="483" height="84" fill="none"/><text y="54" fill="#eff4ff" textLength="483" lengthAdjust="spacingAndGlyphs">cd ~/lab/kernel-drivers</text></g><g class="pos0"><path class="blink" fill="#61f5db" d="M0 58h19v5H0z"/></g></g>
+<g transform="translate(358,0)"><g class="line1"><rect width="483" height="84" fill="none"/><text y="54" fill="#eff4ff" textLength="483" lengthAdjust="spacingAndGlyphs">cd ~/lab/virtualization</text></g><g class="pos1"><path class="blink" fill="#61f5db" d="M0 58h19v5H0z"/></g></g>
+<g transform="translate(358,0)"><g class="line2"><rect width="462" height="84" fill="none"/><text y="54" fill="#eff4ff" textLength="462" lengthAdjust="spacingAndGlyphs">cd ~/lab/game-security</text></g><g class="pos2"><path class="blink" fill="#61f5db" d="M0 58h19v5H0z"/></g></g>
+<g transform="translate(358,0)"><g class="line3"><rect width="504" height="84" fill="none"/><text y="54" fill="#eff4ff" textLength="504" lengthAdjust="spacingAndGlyphs">cd ~/lab/binary-analysis</text></g><g class="pos3"><path class="blink" fill="#61f5db" d="M0 58h19v5H0z"/></g></g>
+<rect class="beat" style="animation-delay:-0ms" x="956" y="25" width="7" height="34" rx="2" fill="#7d7dda"/><rect class="beat" style="animation-delay:-310ms" x="968" y="25" width="7" height="34" rx="2" fill="#af96ff"/><rect class="beat" style="animation-delay:-620ms" x="980" y="25" width="7" height="34" rx="2" fill="#84b2f7"/><rect class="beat" style="animation-delay:-150ms" x="992" y="25" width="7" height="34" rx="2" fill="#64ebdf"/><rect class="beat" style="animation-delay:-460ms" x="1004" y="25" width="7" height="34" rx="2" fill="#7ffbfd"/><rect class="beat" style="animation-delay:-770ms" x="1016" y="25" width="7" height="34" rx="2" fill="#a69af7"/><rect class="beat" style="animation-delay:-300ms" x="1028" y="25" width="7" height="34" rx="2" fill="#f99f94"/><rect class="beat" style="animation-delay:-610ms" x="1040" y="25" width="7" height="34" rx="2" fill="#ffc570"/>
+</svg>

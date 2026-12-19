@@ -1,0 +1,9 @@
+{
+  "name": "smallduck-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Render the public GitHub calendar and language statistics.",
+  "dependencies": {
+    "sharp": "0.35.6"
+  }
+}
