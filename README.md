@@ -1,8 +1,6 @@
 ![Yongzhe Liu · Systems Security ｜ 戴着耳机的像素小鸭在城市夜色中敲代码](./night-shift.gif)
 
-## 你好，我是刘永哲 👋
 
-**中国科学院大学 · 中国科学院信息工程研究所 · 网络空间安全硕士在读**
 
 在 GitHub 上，我叫 **Crying smallDuck**。我写过 Android ARM64 内核模块，也做过一个[网页版五子棋](https://github.com/lyz0351233/GobangGame)。
 
