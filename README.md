@@ -2,11 +2,7 @@
 
 
 
-在 GitHub 上，我叫 **Crying smallDuck**。我写过 Android ARM64 内核模块，也做过一个[网页版五子棋](https://github.com/lyz0351233/GobangGame)。
 
-写五子棋时，我关心怎么判断五子连珠。现在研究游戏安全，我更好奇的是——
-
-> **如果客户端说「我赢了」，服务端凭什么相信它？**
 
 ![smallDuck 的研究目录，依次切换内核驱动、虚拟化、游戏安全和二进制分析](./assets/terminal.svg)
 
